@@ -18,7 +18,7 @@ export default function GlobalNav({ usage }: NavProps) {
   ];
 
   return (
-    <nav className="GlobalNav sticky top-0 left-0">
+    <nav className="GlobalNav">
       <ul
         className={cn("flex text-sm gap-7 justify-center md:gap-40 p-5", {
           "flex-col md:gap-10 text-lg max-lg:text-center p-0":
