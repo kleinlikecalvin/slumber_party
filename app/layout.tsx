@@ -22,7 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${ibmSans.variable} ${tiltWarp.variable} h-full antialiased`}
     >
       <body>
-        <p className="font-headers tracking-[2px] text-9xl m-10 lg:text-center">
+        <p className="font-headers tracking-[2px] text-9xl m-10 lg:text-center text-lavender">
           LET'S PARTY!
         </p>
         <GlobalNav />
