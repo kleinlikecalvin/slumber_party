@@ -68,7 +68,7 @@ export default function GlobalFooter() {
             width={414}
             height={410}
             alt="Googly eye"
-            className="h-auto w-full"
+            className="h-auto w-full rotate-90"
           />
         </div>
       </div>
