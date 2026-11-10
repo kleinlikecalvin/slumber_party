@@ -21,8 +21,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${ibmSans.variable} ${tiltWarp.variable} h-full antialiased`}
     >
-      <body>
-        <p className="font-headers tracking-[2px] text-9xl m-10 lg:text-center text-lavender">
+      <body className="m-6 md:m-12 flex flex-col gap-6 md:gap-12">
+        <p className="font-headers tracking-[2px] text-7xl md:text-9xl text-center text-lavender">
           LET'S PARTY!
         </p>
         <GlobalNav />

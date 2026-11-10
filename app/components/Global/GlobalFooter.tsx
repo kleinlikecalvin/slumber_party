@@ -10,7 +10,7 @@ import GlobalNav from "./GlobalNav";
 
 export default function GlobalFooter() {
   return (
-    <footer className="GlobalFooter bg-navy m-10 rounded-container p-10 flex flex-col gap-10">
+    <footer className="GlobalFooter bg-navy  rounded-container p-10 flex flex-col gap-10">
       <div className="top-content flex max-md:flex-col gap-10 md:justify-between max-md:items-center">
         <div className="left-col flex flex-col gap-10">
           <Image
@@ -62,17 +62,17 @@ export default function GlobalFooter() {
         <div className="center-col flex-2 max-md:border-t max-md:border-b max-md:py-5 border-foreground md:border-l md:pl-15">
           <GlobalNav usage="footer" />
         </div>
-        <div className="right-col flex-1 max-w-40">
+        <div className="right-col flex-1 max-w-40 ">
           <Image
             src={bigGoogly}
             width={414}
             height={410}
             alt="Googly eye"
-            className="h-auto w-full rotate-90"
+            className="h-auto w-full rotate-90 animate-[spin_5s_linear_infinite]"
           />
         </div>
       </div>
-      <p className="bottom-content ml-4 max-md:text-center">
+      <p className="bottom-content ml-4 max-md:text-center ">
         &#169; Ill 2 Thrill Productions 2026
       </p>
     </footer>
