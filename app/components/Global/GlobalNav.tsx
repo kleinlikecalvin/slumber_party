@@ -14,7 +14,7 @@ export default function GlobalNav({ usage }: NavProps) {
     { path: "/", display: "home" },
     { path: "#library", display: "library" },
     { path: "#socials", display: "socials" },
-    { path: "#about", display: "who is morty?" },
+    { path: "#about", display: "about" },
   ];
 
   return (
