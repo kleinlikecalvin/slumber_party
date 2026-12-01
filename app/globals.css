@@ -1,11 +1,22 @@
 @import "tailwindcss";
 
-:root {
-  --background: #121212;
-  --foreground: #f0fafa;
+@layer base {
+  html {
+    --background: #121212;
+    --foreground: #f0fafa;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 18px;
+  }
 }
 
-@theme inline {
+@theme {
+  /* BREAKPOINTS */
+  --breakpoint-*: initial;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 80rem;
+
   /* BRAND COLORS 2026 */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -24,10 +35,20 @@
 
   /* STYLING */
   --radius-container: 45px;
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans);
+  /* ANIMATIONS */
+  --animate-border-color-cycle: color-cycle 8s ease-in-out infinite;
+
+  @keyframes color-cycle {
+    0%,
+    100% {
+      border-color: var(--color-white);
+    }
+    66% {
+      border-color: var(--color-orange);
+    }
+    33% {
+      border-color: var(--color-lavender);
+    }
+  }
 }
