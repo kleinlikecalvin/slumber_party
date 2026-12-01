@@ -10,7 +10,10 @@ import GlobalNav from "./GlobalNav";
 
 export default function GlobalFooter() {
   return (
-    <footer className="GlobalFooter bg-navy  rounded-container p-10 flex flex-col gap-10">
+    <footer
+      className="bg-navy  rounded-container p-10 flex flex-col gap-10"
+      data-component="GlobalFooter"
+    >
       <div className="top-content flex max-md:flex-col gap-10 md:justify-between max-md:items-center">
         <div className="left-col flex flex-col gap-10">
           <Image
@@ -72,8 +75,8 @@ export default function GlobalFooter() {
           />
         </div>
       </div>
-      <p className="bottom-content ml-4 max-md:text-center ">
-        &#169; Ill 2 Thrill Productions 2026
+      <p className="bottom-content ml-4 max-md:text-center text-sm">
+        &#169; Tubes & Tape Productions {new Date().getFullYear()}
       </p>
     </footer>
   );
