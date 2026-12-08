@@ -9,6 +9,13 @@
     font-family: var(--font-sans);
     font-size: 18px;
   }
+  a {
+    transition: ease-in-out 0.2s;
+  }
+  a:hover {
+    color: var(--color-orange);
+    cursor: pointer;
+  }
 }
 
 @theme {
@@ -38,6 +45,7 @@
 
   /* ANIMATIONS */
   --animate-border-color-cycle: color-cycle 8s ease-in-out infinite;
+  --animate-look-around: look-around 10s ease-in-out infinite;
 
   @keyframes color-cycle {
     0%,
@@ -49,6 +57,22 @@
     }
     33% {
       border-color: var(--color-lavender);
+    }
+  }
+
+  @keyframes look-around {
+    0%,
+    100% {
+      transform: rotate(90deg);
+    }
+    75% {
+      transform: rotate(45deg);
+    }
+    50% {
+      transform: rotate(-45deg);
+    }
+    25% {
+      transform: rotate(-90deg);
     }
   }
 }
