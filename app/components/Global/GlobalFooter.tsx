@@ -1,12 +1,9 @@
 import Image from "next/image";
 import logo from "@/public/logos/party_logo_real_googly.svg";
-import yt from "@/public/icons/youtube_icon_orange.svg";
-import ig from "@/public/icons/ig_icon_orange.svg";
-import tiktok from "@/public/icons/tiktok_icon_orange.svg";
-import mastadon from "@/public/icons/mastadon_icon_orange.svg";
 import bigGoogly from "@/public/decorations/big_googly_left.png";
 import Link from "next/link";
 import GlobalNav from "./GlobalNav";
+import { SocialLink, socials } from "@/app/types/SocialLink";
 
 export default function GlobalFooter() {
   return (
@@ -23,43 +20,19 @@ export default function GlobalFooter() {
             alt="Slumber party logo"
             className="ml-3 block"
           />
-          <div className="socials-container flex h-10">
-            <Link href="tbd🚨">
-              <Image
-                src={yt}
-                width={267}
-                height={150}
-                alt="Youtube icon"
-                className="h-10 w-auto"
-              />
-            </Link>
-            <Link href="tbd🚨">
-              <Image
-                src={ig}
-                width={267}
-                height={150}
-                alt="Instagram icon"
-                className="h-10 w-auto"
-              />
-            </Link>
-            <Link href="tbd🚨">
-              <Image
-                src={tiktok}
-                width={267}
-                height={150}
-                alt="Tiktok icon"
-                className="h-10 w-auto"
-              />
-            </Link>
-            <Link href="tbd🚨">
-              <Image
-                src={mastadon}
-                width={267}
-                height={150}
-                alt="Mastadon icon"
-                className="h-10 w-auto"
-              />
-            </Link>
+          <div className="socials-container flex gap-4">
+            {socials.map(({ id, url, imageUrl, imageWidth, imageHeight }) => (
+              <Link href={url} className="overflow-hidden h-20 w-20">
+                <span className="sr-only">Visit {id}</span>
+                <Image
+                  src={imageUrl}
+                  width={imageWidth}
+                  height={imageHeight}
+                  alt=""
+                  className="h-full object-fill"
+                />
+              </Link>
+            ))}
           </div>
         </div>
         <div className="center-col flex-2 max-md:border-t max-md:border-b max-md:py-5 border-foreground md:border-l md:pl-15">
@@ -71,7 +44,7 @@ export default function GlobalFooter() {
             width={414}
             height={410}
             alt="Googly eye"
-            className="h-auto w-full rotate-90 animate-[spin_5s_linear_infinite]"
+            className="h-auto w-full rotate-90 animate-look-around"
           />
         </div>
       </div>
