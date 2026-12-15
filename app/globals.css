@@ -12,6 +12,10 @@
   a {
     transition: ease-in-out 0.2s;
   }
+  a.anti-link {
+    font-weight: 700;
+    color: var(--color-lavender);
+  }
   a:hover {
     color: var(--color-orange);
     cursor: pointer;
