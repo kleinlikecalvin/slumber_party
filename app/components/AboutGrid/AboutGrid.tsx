@@ -19,10 +19,18 @@ export default function AboutGrid() {
           <h3 className={HEADER_CLASSES}>SLUMBER PARTY</h3>
           <p className={CALLOUT_CLASSES}>I was just resting my eyes!</p>
           <p data-component="copy">
-            You know those slumber parties where you watch movies, talk about
-            everything, dance around, eat snacks, and generally have no idea
-            what's going to happen next? That's what we're doing here. Welcome
-            to Slumber Party!
+            You know those sleepovers where you talk all night, watch movies,
+            and have no idea what's going to happen next? That's what we're
+            doing here. Welcome to Slumber Party! A campy, nostalgic,
+            all-things-slumber-party variety show.{" "}
+            <a
+              href="https://www.youtube.com/@slumber_party_day?sub_confirmation=1"
+              target="_blank"
+              className="anti-link"
+            >
+              Make sure to RSVP{" "}
+            </a>
+            (subscribe 😉) so you don’t miss out on the party!
           </p>
         </div>
         <div className={IMAGE_CONTAINER_CLASSES}>
@@ -30,7 +38,7 @@ export default function AboutGrid() {
             src={yawn}
             height={2438}
             width={2690}
-            alt="Slumber party host Morty Day yawning"
+            alt="Slumber party host Morty Day yawning."
             className={IMAGE_CLASSES}
           />
         </div>
